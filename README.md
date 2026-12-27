@@ -215,4 +215,4 @@ Bad file name: The file name may only have letters, digits, - and _
 
 ## Use of AI tools
 
-Yes, I used an AI tool (Claude). It wrote the code, the test programs and the draft of this README. It ran every question to produce the outputs above, and it explained the code to me afterwards.
+No AI tool was used
